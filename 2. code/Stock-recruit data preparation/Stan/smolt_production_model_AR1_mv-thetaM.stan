@@ -135,7 +135,7 @@ transformed parameters {
     O1[y] = theta[y] * N1[y];
     O2[y] = N2[y]; // all age2s outmigrate
     // Annual age proportions of smolts
-    p1[y] = O1[y] / N_lake[y];
+    p1[y] = O1[y] / N_lake[y]; // Error: this should be a fraction of the O_total population
     p2[y] = O2[y] / N_lake[y];
     // annual average smolt weight on natural scale (g)
     w1[y] = exp(w1_ln[y]);
